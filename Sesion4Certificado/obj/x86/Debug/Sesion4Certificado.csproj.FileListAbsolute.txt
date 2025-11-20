@@ -1,0 +1,4 @@
+C:\Users\mjopr\Downloads\Sesion4Certificado\Sesion4Certificado\Sesion4Certificado\bin\Debug\Sesion4Certificado.exe
+C:\Users\mjopr\Downloads\Sesion4Certificado\Sesion4Certificado\Sesion4Certificado\bin\Debug\Sesion4Certificado.pdb
+C:\Users\mjopr\Downloads\Sesion4Certificado\Sesion4Certificado\Sesion4Certificado\obj\x86\Debug\Sesion4Certificado.exe
+C:\Users\mjopr\Downloads\Sesion4Certificado\Sesion4Certificado\Sesion4Certificado\obj\x86\Debug\Sesion4Certificado.pdb
